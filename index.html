@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Botánico — Nuestra Carta</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="logo">b.</div>
+      <h1 class="hero-title"><em>nuestra</em> carta</h1>
+      <p class="hero-address">O'Higgins 978, Concepción · Frente a tribunales</p>
+    </div>
+  </header>
+
+  <!-- FILOSOFIA -->
+  <section class="filosofia">
+    <p>Trabajamos exclusivamente con <strong>syrups sin azúcar</strong> y <strong>leches sin lactosa</strong>.</p>
+    <p class="sub">Colaboramos con productores locales y tostadurías de Concepción, apoyando la economía de la zona y priorizando ingredientes naturales de mejor calidad.</p>
+    <div class="leche-badge">
+      <span>Elige tu leche sin costo adicional</span>
+      <div class="leche-opts">
+        <span>Descremada</span>
+        <span>Entera</span>
+        <span>Vegetal</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- NAV CATEGORIES -->
+  <nav class="cat-nav" id="catNav">
+    <button class="cat-btn active" data-cat="espresso">Espresso</button>
+    <button class="cat-btn" data-cat="leche">Con Leche</button>
+    <button class="cat-btn" data-cat="frio">Café Frío</button>
+    <button class="cat-btn" data-cat="matcha">Matcha & Chai</button>
+    <button class="cat-btn" data-cat="helado">Con Helado</button>
+    <button class="cat-btn" data-cat="infusiones">Infusiones</button>
+    <button class="cat-btn" data-cat="smoothies">Smoothies</button>
+    <button class="cat-btn" data-cat="especiales">Especiales</button>
+    <button class="cat-btn" data-cat="dulces">Dulces</button>
+    <button class="cat-btn" data-cat="comida">Comida</button>
+  </nav>
+
+  <!-- MENU SECTIONS -->
+  <main class="menu-main">
+
+    <!-- ESPRESSO -->
+    <section class="menu-section active" id="espresso">
+      <h2 class="section-title">Espresso</h2>
+      <div class="items-grid">
+        <div class="item-card">
+          <div class="item-info">
+            <h3>Espresso</h3>
+            <p>Doble carga de café intenso</p>
+          </div>
+          <span class="price">$2.700</span>
+        </div>
+        <div class="item-card">
+          <div class="item-info">
+            <h3>Americano</h3>
+            <p>Doble carga de espresso con agua caliente</p>
+          </div>
+          <span class="price">$2.900</span>
+        </div>
+        <div class="item-card">
+          <div class="item-info">
+            <h3>Espresso Tonic</h3>
+            <p>Doble carga de espresso frío con agua tónica</p>
+          </div>
+          <span class="price">$3.800</span>
+        </div>
+        <div class="item-card">
+          <div class="item-info">
+            <h3>Espresso Tonic <span class="tag">pequeño</span></h3>
+            <p>Doble carga de espresso frío con agua tónica</p>
+          </div>
+          <span class="price">$3.250</span>
+        </div>
+        <div class="item-card featured">
+          <div class="item-info">
+            <h3>Espresso Pink Tonic</h3>
+            <p>Espresso frío con tónica rosada</p>
+          </div>
+          <span class="price">$5.200</span>
+        </div>
+        <div class="item-card featured">
+          <div class="item-info">
+            <h3>Espresso Naranja</h3>
+            <p>Doble carga de espresso frío con jugo de naranja natural · con pink tonic +$500</p>
+          </div>
+          <span class="price">$4.200</span>
+        </div>
+        <div class="item-card">
+          <div class="item-info">
+            <h3>Cold Brew</h3>
+            <p>Café extraído en frío por 16 horas</p>
+          </div>
+          <span class="price">$3.490</span>
+        </div>
+        <div class="item-card">
+          <div class="item-info">
+            <h3>Cold Brew Sabores <span class="tag">sabores</span></h3>
+            <p>Nuestro cold brew con sabor a elección</p>
+          </div>
+          <span class="price">$3.900</span>
+        </div>
+        <div class="item-card">
+          <div class="item-info">
+            <h3>Café Filtrado</h3>
+            <p>Café extraído manualmente en V60, suave y aromático</p>
+          </div>
+          <span class="price">$3.100</span>
+        </div>
+        <div class="item-card">
+          <div class="item-info">
+            <h3>Macchiato</h3>
+            <p>Espresso intenso suavizado con un toque de leche vaporizada</p>
+          </div>
+          <span class="price">$3.150</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- CON LECHE -->
+    <section class="menu-section" id="leche">
+      <h2 class="section-title">Con Leche</h2>
+      <div class="items-grid">
+        <div class="item-card">
+          <div class="item-info">
+            <h3>Latte</h3>
+            <p>Espresso suave con leche vaporizada y textura sedosa</p>
+          </div>
+          <span class="price">$4.300</span>
+        </div>
+        <div class="item-card">
+          <div class="item-info">
+            <h3>Cappuccino</h3>
+            <p>Espresso suave con leche vaporizada y espuma aireada</p>
+          </div>
+          <span class="price">$3.900</span>
+        </div>
+        <div class="item-card">
+          <div class="item-info">
+            <h3>Flat White</h3>
+            <p>Café más intenso con menos espuma</p>
+          </div>
+          <span class="price">$3.450</span>
+        </div>
+        <div class="item-card">
+          <div class="item-info">
+            <h3>Latte Sabores <span class="tag">syrup sin azúcar</span></h3>
+            <p>Vainilla · Caramelo · Avellana · Chai · Pumpkin Spice</p>
+          </div>
+          <span class="price">$4.700</span>
+        </div>
+        <div class="item-card">
+          <div class="item-info">
+            <h3>Mocha</h3>
+            <p>Latte con chocolate negro 63% cacao o 60% cacao sin azúcar, con monedas de chocolate</p>
+          </div>
+          <span class="price">$4.450</span>
+        </div>
+        <div class="item-card">
+          <div class="item-info">
+            <h3>Mocha Blanco</h3>
+            <p>Latte con chocolate blanco, preparado con monedas de chocolate</p>
+          </div>
+          <span class="price">$4.500</span>
+        </div>
+        <div class="item-card">
+          <div class="item-info">
+            <h3>Chocolate Caliente</h3>
+            <p>Taza de leche caliente con monedas de chocolate 63% o sin azúcar 60% cacao</p>
+          </div>
+          <span class="price">$4.450</span>
+        </div>
+        <div class="item-card featured">
+          <div class="item-info">
+            <h3>Latte y Crema de Avellanas</h3>
+            <p>Latte con borde de crema de avellanas y cacao tipo Nutella vegana, sin azúcar y sin gluten</p>
+          </div>
+          <span class="price">$5.250</span>
+        </div>
+        <div class="item-card featured">
+          <div class="item-info">
+            <h3>Pistacho y Chocolate</h3>
+            <p>Mocha con borde de crema de pistacho y trozos de pistacho natural</p>
+          </div>
+          <span class="price">$5.650</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- CAFÉ FRÍO -->
+    <section class="menu-section" id="frio">
+      <h2 class="section-title">Café Frío</h2>
+      <h3 class="subsection">Cold Foam</h3>
+      <div class="items-grid">
+        <div class="item-card">
+          <div class="item-info">
+            <h3>Latte Cold Foam</h3>
+            <p>Latte terminado con suave crema, servido en frío</p>
+          </div>
+          <span class="price">$4.900</span>
+        </div>
+        <div class="item-card">
+          <div class="item-info">
+            <h3>Matcha Latte Cold Foam</h3>
+            <p>Matcha con leche terminado con suave crema, servido en frío</p>
+          </div>
+          <span class="price">$5.400</span>
+        </div>
+        <div class="item-card">
+          <div class="item-info">
+            <h3>Chai Latte Cold Foam</h3>
+            <p>Chai latte con leche, terminado con suave crema, servido en frío</p>
+          </div>
+          <span class="price">$5.300</span>
+        </div>
+      </div>
+      <h3 class="subsection">Ice Latte</h3>
+      <div class="items-grid">
+        <div class="item-card">
+          <div class="item-info">
+            <h3>Ice Latte</h3>
+            <p>Espresso con leche a elección y hielo</p>
+          </div>
+          <span class="price">$4.450</span>
+        </div>
+        <div class="item-card">
+          <div class="item-info">
+            <h3>Ice Latte Sabores <span class="tag">sabores</span></h3>
+            <p>Espresso con leche y syrup sin azúcar a elección</p>
+          </div>
+          <span class="price">$4.850</span>
+        </div>
+      </div>
+      <h3 class="subsection">Golden</h3>
+      <div class="items-grid">
+        <div class="item-card">
+          <div class="item-info">
+            <h3>Golden Milk</h3>
+            <p>Infusión de cúrcuma y especias con leche a elección</p>
+          </div>
+          <span class="price">$4.250</span>
+        </div>
+        <div class="item-card">
+          <div class="item-info">
+            <h3>Dirty Golden Latte</h3>
+            <p>Golden milk con shot de espresso</p>
+          </div>
+          <span class="price">$4.750</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- MATCHA & CHAI -->
+    <section class="menu-section" id="matcha">
+      <h2 class="section-title">Matcha & Chai</h2>
+      <h3 class="subsection">Chai</h3>
+      <div class="items-grid">
+        <div class="item-card">
+          <div class="item-info">
+            <h3>Chai</h3>
+            <p>Infusión de especias</p>
+          </div>
+          <span class="price">$3.900</span>
+        </div>
+        <div class="item-card">
+          <div class="item-info">
+            <h3>Chai Latte</h3>
+            <p>Chai con leche a elección</p>
+          </div>
+          <span class="price">$4.250</span>
+        </div>
+        <div class="item-card">
+          <div class="item-info">
+            <h3>Dirty Chai</h3>
+            <p>Chai latte con shot de espresso</p>
+          </div>
+          <span class="price">$4.650</span>
+        </div>
+      </div>
+      <h3 class="subsection">Matcha</h3>
+      <div class="items-grid">
+        <div class="item-card">
+          <div class="item-info">
+            <h3>Matcha</h3>
+            <p>Té verde japonés</p>
+          </div>
+          <span class="price">$4.800</span>
+        </div>
+        <div class="item-card">
+          <div class="item-info">
+            <h3>Matcha Latte</h3>
+            <p>Té verde japonés con leche a elección</p>
+          </div>
+          <span class="price">$5.200</span>
+        </div>
+        <div class="item-card">
+          <div class="item-info">
+            <h3>Matcha Latte Frío con Fruta</h3>
+            <p>Matcha con leche a elección y fruta natural</p>
+          </div>
+          <span class="price">$5.600</span>
+        </div>
+        <div class="item-card">
+          <div class="item-info">
+            <h3>Matcha Latte Sabores <span class="tag">sabores</span></h3>
+            <p>Matcha con leche y syrup sin azúcar a elección</p>
+          </div>
+          <span class="price">$5.600</span>
+        </div>
+        <div class="item-card">
+          <div class="item-info">
+            <h3>Matcha Naranja Frío</h3>
+            <p>Matcha frío con jugo de naranja</p>
+          </div>
+          <span class="price">$5.600</span>
+        </div>
+        <div class="item-card featured">
+          <div class="item-info">
+            <h3>Dirty Matcha Latte</h3>
+            <p>Matcha latte con espresso</p>
+          </div>
+          <span class="price">$5.700</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- CON HELADO -->
+    <section class="menu-section" id="helado">
+      <h2 class="section-title">Con Helado</h2>
+      <div class="items-grid">
+        <div class="item-card">
+          <div class="item-info">
+            <h3>Affogato Espresso</h3>
+            <p>Helado de vainilla con shot de espresso caliente</p>
+          </div>
+          <span class="price">$4.800</span>
+        </div>
+        <div class="item-card">
+          <div class="item-info">
+            <h3>Affogato Matcha</h3>
+            <p>Helado de vainilla con matcha caliente</p>
+          </div>
+          <span class="price">$5.450</span>
+        </div>
+        <div class="item-card featured">
+          <div class="item-info">
+            <h3>Café Helado Tradicional</h3>
+            <p>Helado de vainilla con espresso, leche y crema batida opcional</p>
+          </div>
+          <span class="price">$5.800</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- INFUSIONES -->
+    <section class="menu-section" id="infusiones">
+      <h2 class="section-title">Infusiones & Fríos</h2>
+      <div class="items-grid">
+        <div class="item-card">
+          <div class="item-info">
+            <h3>Té Variedades</h3>
+            <p>Earl Grey · Té negro con berries · Té verde · English Breakfast</p>
+          </div>
+          <span class="price">$2.900</span>
+        </div>
+        <div class="item-card">
+          <div class="item-info">
+            <h3>Ice Tea</h3>
+            <p>Botánico · Té negro con berries · Infusiones</p>
+          </div>
+          <span class="price">$2.900</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SMOOTHIES & BEBIDAS -->
+    <section class="menu-section" id="smoothies">
+      <h2 class="section-title">Smoothies & Bebidas</h2>
+      <h3 class="subsection">Bebidas</h3>
+      <div class="items-grid">
+        <div class="item-card">
+          <div class="item-info">
+            <h3>Jugos Naturales</h3>
+          </div>
+          <span class="price">$3.850</span>
+        </div>
+        <div class="item-card">
+          <div class="item-info">
+            <h3>Limonadas</h3>
+          </div>
+          <span class="price">$3.450</span>
+        </div>
+        <div class="item-card">
+          <div class="item-info">
+            <h3>Kombucha</h3>
+          </div>
+          <span class="price">$3.450</span>
+        </div>
+        <div class="item-card">
+          <div class="item-info">
+            <h3>Agua Mineral con/sin gas</h3>
+            <p>Vital</p>
+          </div>
+          <span class="price">$2.200</span>
+        </div>
+      </div>
+      <h3 class="subsection">Smoothies</h3>
+      <div class="items-grid">
+        <div class="item-card">
+          <div class="item-info">
+            <h3>Smoothie</h3>
+            <p>Frutilla · Manjar · Plátano · Chocolate · Mantequilla de Maní · Mango · Nutella Vegana · Oreo — Elige tu leche y dos sabores</p>
+          </div>
+          <span class="price">$4.900</span>
+        </div>
+        <div class="item-card">
+          <div class="item-info">
+            <h3>Proteico</h3>
+            <p>Base de leche a elección + scoop de proteína whey o vegana + dos sabores · con leche proteica +$700</p>
+          </div>
+          <span class="price">$5.550</span>
+        </div>
+        <div class="item-card">
+          <div class="item-info">
+            <h3>Frappuccino</h3>
+            <p>Batido frío con leche a elección y espresso</p>
+          </div>
+          <span class="price">$4.850</span>
+        </div>
+        <div class="item-card">
+          <div class="item-info">
+            <h3>Frappuccino Sabores <span class="tag">sabores</span></h3>
+            <p>Batido frío con leche y espresso, con syrup sin azúcar a elección</p>
+          </div>
+          <span class="price">$5.250</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ESPECIALES -->
+    <section class="menu-section" id="especiales">
+      <h2 class="section-title">Especiales Botánico</h2>
+      <div class="items-grid">
+        <div class="item-card featured">
+          <div class="item-info">
+            <h3>Matchai</h3>
+            <p>Base de chai latte, seguido de matcha y terminado con cremoso cold foam. Servido en frío.</p>
+          </div>
+          <span class="price">$5.900</span>
+        </div>
+        <div class="item-card featured">
+          <div class="item-info">
+            <h3>Tiramisú Cold Foam</h3>
+            <p>Ice latte o matcha latte terminado con suave crema sabor a tiramisú, con galleta de champaña</p>
+          </div>
+          <span class="price">$5.900</span>
+        </div>
+      </div>
+      <div class="extras-box">
+        <h3 class="subsection">Extras</h3>
+        <div class="extras-grid">
+          <div class="extra-item"><span>Leche proteica</span><span>$700</span></div>
+          <div class="extra-item"><span>Scoop de proteína whey o vegana</span><span>$1.250</span></div>
+          <div class="extra-item"><span>Borde crema de pistacho y trozo de pistacho</span><span>$1.150</span></div>
+          <div class="extra-item"><span>Borde crema de avellanas</span><span>$950</span></div>
+          <div class="extra-item"><span>Crema batida</span><span>$800</span></div>
+          <div class="extra-item"><span>Extra leche</span><span>$600</span></div>
+          <div class="extra-item"><span>Shot de espresso</span><span>$800</span></div>
+          <div class="extra-item"><span>Syrup sin azúcar</span><span>$700</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DULCES -->
+    <section class="menu-section" id="dulces">
+      <h2 class="section-title">Dulces</h2>
+      <h3 class="subsection">Dulces Crudi-Veganos sin Azúcar</h3>
+      <div class="items-grid">
+        <div class="item-card">
+          <div class="item-info">
+            <h3>Cheesecake de Chocolate</h3>
+            <p>Relleno cremoso a base de castañas de cajú</p>
+          </div>
+          <span class="price">$4.200</span>
+        </div>
+        <div class="item-card">
+          <div class="item-info">
+            <h3>Cheesecake Frutos Rojos</h3>
+            <p>Cremoso relleno a base de castañas de cajú</p>
+          </div>
+          <span class="price">$4.200</span>
+        </div>
+        <div class="item-card">
+          <div class="item-info">
+            <h3>Barritas</h3>
+            <p>Snickers de maní o almendra</p>
+          </div>
+          <span class="price">$2.600</span>
+        </div>
+      </div>
+      <h3 class="subsection">Bombones Veganos sin Azúcar</h3>
+      <div class="items-grid">
+        <div class="item-card">
+          <div class="item-info">
+            <h3>Cookies & Cream</h3>
+            <p>Bombón tipo oreo sin azúcar</p>
+          </div>
+          <span class="price">$2.400</span>
+        </div>
+        <div class="item-card">
+          <div class="item-info">
+            <h3>Manjar Nuez y Coco</h3>
+            <p>Bombón de manjar endulzado con alulosa, coco rallado y nueces</p>
+          </div>
+          <span class="price">$2.400</span>
+        </div>
+        <div class="item-card">
+          <div class="item-info">
+            <h3>Mantequilla de Maní y Coco</h3>
+            <p>Bombón de mantequilla de maní 100% natural y coco rallado</p>
+          </div>
+          <span class="price">$2.400</span>
+        </div>
+        <div class="item-card">
+          <div class="item-info">
+            <h3>Ferrero Rawcher</h3>
+            <p>Bombón de dátiles, avellana europea, crema de avellana sin azúcar y cacao</p>
+          </div>
+          <span class="price">$2.400</span>
+        </div>
+        <div class="item-card">
+          <div class="item-info">
+            <h3>Crocantes</h3>
+            <p>Galleta crocante de frutos secos y semillas</p>
+          </div>
+          <span class="price">$1.100</span>
+        </div>
+        <div class="item-card">
+          <div class="item-info">
+            <h3>Alfajores Chocolate Manjar</h3>
+            <p>Galletas de chocolate, relleno de manjar y cubierta de chocolate negro</p>
+          </div>
+          <span class="price">$2.400</span>
+        </div>
+      </div>
+      <h3 class="subsection">Tortas y Dulces</h3>
+      <div class="items-grid">
+        <div class="item-card featured">
+          <div class="item-info">
+            <h3>Torta Amor</h3>
+            <p>Hojarascas rellenas de manjar, crema chantilly y frambuesas naturales</p>
+          </div>
+          <span class="price">$5.290</span>
+        </div>
+        <div class="item-card">
+          <div class="item-info">
+            <h3>New York Cookies</h3>
+            <p>Galletas crujientes con suave relleno — consulta por sabor del día</p>
+          </div>
+          <span class="price">$4.900</span>
+        </div>
+      </div>
+      <h3 class="subsection">Croissants Rellenos</h3>
+      <div class="items-grid">
+        <div class="item-card">
+          <div class="item-info">
+            <h3>Crema de Pistacho</h3>
+            <p>Relleno de crema de pistacho y pistachos en trozos</p>
+          </div>
+          <span class="price">$4.900</span>
+        </div>
+        <div class="item-card">
+          <div class="item-info">
+            <h3>Crema de Avellanas y Frutillas</h3>
+            <p>Crema de avellanas y cacao vegano sin azúcar, terminada con frutillas frescas</p>
+          </div>
+          <span class="price">$4.900</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMIDA -->
+    <section class="menu-section" id="comida">
+      <h2 class="section-title">Comida</h2>
+      <h3 class="subsection">Açaí Bowl</h3>
+      <div class="items-grid">
+        <div class="item-card featured">
+          <div class="item-info">
+            <h3>Açaí Bowl</h3>
+            <p>Base de açaí natural sin azúcar añadida, con toppings de frutilla, plátano, arándanos y granola endulzada con miel</p>
+          </div>
+          <span class="price">$7.500</span>
+        </div>
+      </div>
+      <h3 class="subsection">Sándwich Focaccia</h3>
+      <div class="items-grid">
+        <div class="item-card">
+          <div class="item-info">
+            <h3>Focaccia de Jamón Serrano</h3>
+            <p>Jamón serrano, verduras asadas, rúcula fresca y pesto</p>
+          </div>
+          <span class="price">$6.900</span>
+        </div>
+        <div class="item-card">
+          <div class="item-info">
+            <h3>Focaccia Veggie</h3>
+            <p>Tomates deshidratados en aceite de oliva, verduras asadas, rúcula fresca y pesto</p>
+          </div>
+          <span class="price">$6.900</span>
+        </div>
+      </div>
+      <h3 class="subsection">Sándwich de Masa Madre</h3>
+      <div class="items-grid">
+        <div class="item-card">
+          <div class="item-info">
+            <h3>Sándwich de Salmón Ahumado</h3>
+            <p>Hogaza multi semillas, queso crema, salmón ahumado, rúcula fresca y pesto</p>
+          </div>
+          <span class="price">$6.550</span>
+        </div>
+        <div class="item-card">
+          <div class="item-info">
+            <h3>Sándwich de Ricotta y Tomate</h3>
+            <p>Hogaza multi semillas, ricotta, tomates cherry, albahaca fresca en aceite de oliva y pesto</p>
+          </div>
+          <span class="price">$6.450</span>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="logo-footer">b.</div>
+    <p>O'Higgins 978, Concepción</p>
+    <p class="muted">Frente a tribunales</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
